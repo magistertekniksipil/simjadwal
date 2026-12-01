@@ -4,5 +4,5 @@
 //  (berakhiran /exec), lihat README.md Langkah B.
 // ============================================================
 window.SIMJADWAL_CONFIG = {
-  API_URL: 'GANTI_DENGAN_URL_WEB_APP_SIMJADWAL'
+  API_URL: 'https://script.google.com/macros/s/AKfycbw4b4jwJGwRpJeHWAQb8Uj7fEH-HsblfZOdlBbL4LsfDLmcKsxuwe5Z4tHVDPRdNA_H/exec'
 };
